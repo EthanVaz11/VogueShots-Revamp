@@ -1,0 +1,42 @@
+.swiper-pagination {
+  bottom: 0 !important;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+}
+
+.swiper-pagination-bullet.custom-bullet {
+  width: 8px !important;
+  height: 8px !important;
+
+  border-radius: 999px;
+
+  background: rgba(200, 169, 107, 0.18) !important;
+
+  border: 1px solid rgba(200, 169, 107, 0.25);
+
+  opacity: 1 !important;
+
+  transition: all 0.35s ease;
+
+  transform: scale(1);
+}
+
+.swiper-pagination-bullet-active.custom-bullet {
+  background: #c8a96b !important;
+
+  border-color: #e7c98f;
+
+  transform: scale(1.35);
+
+  box-shadow:
+    0 0 10px rgba(200, 169, 107, 0.5),
+    0 0 24px rgba(200, 169, 107, 0.25);
+}
+
+.swiper {
+  --swiper-pagination-bottom: -5px;
+  --swiper-pagination-top: 22rem;
+}
