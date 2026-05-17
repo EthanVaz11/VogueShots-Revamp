@@ -50,7 +50,7 @@ export default function DesktopCardGrid() {
             <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/10 to-transparent opacity-80"></div>
 
             {/* Category */}
-            <label className="absolute bottom-5 left-5 bg-black/65 backdrop-blur-md border border-[#C8A96B]/20 text-[#E7C98F] px-4 py-2 rounded-full text-[11px] tracking-[0.25em] uppercase font-medium">
+            <label className="absolute bottom-5 left-5 bg-black/65 backdrop-blur-md border border-[#C8A96B]/20 text-[#E7C98F] px-4 py-2 rounded-none text-[11px] tracking-[0.25em] uppercase font-medium">
               {card.category}
             </label>
           </div>
