@@ -6,6 +6,7 @@ import Stats from "./components/stats";
 import MobileStackCarousel from "./components/stackCard";
 import DesktopCardGrid from "./components/cardGrid";
 import Navbar from "./components/Navbar";
+import Footer from "./components/footer";
 
 export default function Home() {
   return (
@@ -21,6 +22,9 @@ export default function Home() {
           <MobileStackCarousel />
         </div>
       </main>
+      <footer>
+        <Footer />
+      </footer>
     </div>
   );
 }
