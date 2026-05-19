@@ -65,7 +65,7 @@ export default function TestimonialsSlider() {
       >
         {testimonials.map((item, index) => (
           <SwiperSlide key={index} className="flex !h-auto !overflow-visible">
-            <div className="flex flex-col w-full min-h-[320px] rounded-[28px] border border-[#C8A96B]/10 bg-gradient-to-b from-[#151515] to-[#0A0A0A] p-8 transition-all duration-500 hover:border-[#C8A96B]/70 hover:-translate-y-2 hover:shadow-[0_10px_50px_rgba(200,169,107,0.12)]">
+            <div className="flex flex-col w-full min-h-[320px] rounded-none border border-[#C8A96B]/10 bg-gradient-to-b from-[#151515] to-[#0A0A0A] p-8 transition-all duration-500 hover:border-[#C8A96B]/70 hover:-translate-y-2 hover:shadow-[0_10px_50px_rgba(200,169,107,0.12)]">
               <div className="flex flex-col h-full">
                 {/* Top */}
                 <div className="flex items-start justify-between mb-6">
