@@ -2,7 +2,7 @@
 
 import { Swiper, SwiperSlide } from "swiper/react";
 import { EffectCoverflow, Pagination } from "swiper/modules";
-import "../styles/workCarousel.css"
+import "../styles/workCarousel.css";
 
 import "swiper/css";
 import "swiper/css/pagination";
@@ -66,7 +66,6 @@ export default function PreviousWorkCarousel() {
         centeredSlides
         loop
         grabCursor
-        slidesPerView={1.8}
         spaceBetween={40}
         coverflowEffect={{
           rotate: 0,
@@ -75,7 +74,11 @@ export default function PreviousWorkCarousel() {
           modifier: 1,
           scale: 0.8,
         }}
+        slidesPerView={1}
         breakpoints={{
+          768: {
+            slidesPerView: 1.2,
+          },
           1024: {
             slidesPerView: 1.8,
           },
@@ -90,7 +93,7 @@ export default function PreviousWorkCarousel() {
                 <img
                   src={project.image}
                   alt={project.title}
-                  className="w-full aspect-[16/10] object-cover"
+                  className="w-full h-[320px] md:h-auto md:aspect-[16/10] object-cover"
                 />
               </div>
 
