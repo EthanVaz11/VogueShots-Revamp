@@ -34,7 +34,7 @@ const testimonials = [
 
 export default function TestimonialsSlider() {
   return (
-    <section className="w-full py-24 overflow-hidden">
+    <section className="w-full pt-24 overflow-hidden">
       {/* Heading */}
       <div className="mb-14">
         <p className="uppercase tracking-[0.35em] text-[#C8A96B] text-sm mb-4">

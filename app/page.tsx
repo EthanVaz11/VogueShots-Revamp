@@ -7,6 +7,7 @@ import MobileStackCarousel from "./components/stackCard";
 import DesktopCardGrid from "./components/cardGrid";
 import Navbar from "./components/Navbar";
 import Footer from "./components/footer";
+import PreviousWorkCarousel from "./components/ourPreviousWork";
 
 export default function Home() {
   return (
@@ -19,6 +20,7 @@ export default function Home() {
           <TestimonialsSlider />
           <Stats />
           <DesktopCardGrid />
+          <PreviousWorkCarousel />
           <MobileStackCarousel />
         </div>
       </main>

@@ -1,0 +1,8 @@
+.portfolio-swiper .swiper-slide img {
+  filter: blur(8px);
+  transition: all 0.5s ease;
+}
+
+.portfolio-swiper .swiper-slide-active img {
+  filter: blur(0);
+}

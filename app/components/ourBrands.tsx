@@ -8,9 +8,9 @@ export default function OurBrands() {
   ];
 
   return (
-    <section className="w-full py-20 overflow-hidden">
+    <section className="w-full pt-24 overflow-hidden">
       {/* Heading */}
-      <div className="mb-14">
+      <div className="mb-5">
         <p className="text-[#C8A96B]/70 uppercase tracking-[0.35em] text-xs mb-4">
           Trusted By
         </p>
